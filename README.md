@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Hamza 👋
 
-### TikTok Automation Specialist | AI Creative Technologist | Software Engineering Student
+### Professional Videographer & Editor | AI Video Creator & Graphic Designer | AI Prompt Engineer | Content Creator | Software Requirements Engineer | Front-End Web Developer | Mobile App Developer | Founder — MH Creative Studio
 
 I'm Muhammad Hamza, a Software Engineering student and creative technology professional passionate about artificial intelligence, software development, digital media, and innovative digital solutions.
 
@@ -19,7 +19,8 @@ I combine technical knowledge with creative thinking to develop digital solution
 - **Artificial Intelligence:** Machine Learning
 - **Software Engineering:** Software Requirements Engineering
 - **Software Architecture:** Software Design & Architecture
-- **Web Development:** Web Engineering
+- **Web Development:** Web Engineering, HTML, CSS, JavaScript
+- **Mobile App Development:** Android Studio
 
 ## 🤖 AI & Creative Technology
 
@@ -27,16 +28,14 @@ I combine technical knowledge with creative thinking to develop digital solution
 - AI Video Creation
 - AI-Powered Graphic Design
 - AI Image Generation
-- AI Creative Services
 - Image & Video Advertising
 - Creative Workflow Development
 
 ## 🎬 Digital Media & Content Creation
 
-- Professional Videography
-- Video Editing with CapCut
+- Professional Videography & Video Editing
+- CapCut Editing
 - Graphic Design
-- AI Video Editing
 - Digital Advertising
 - Social Media Content Creation
 - Visual Storytelling
@@ -63,13 +62,29 @@ Bringing over two years of experience in TikTok Automation, content workflows, c
 
 Exploring AI-powered creativity through video production, graphic design, image generation, prompt engineering, and digital advertising.
 
-### Videographer & Video Editor
+### Professional Videographer & Editor
 
 Creating and editing engaging visual content using professional videography techniques and CapCut editing workflows.
+
+### AI Prompt Engineer
+
+Developing and refining AI prompts to generate creative visuals, videos, advertising concepts, and digital content.
 
 ### SEO & Content Researcher
 
 Researching content ideas, exploring trends, and applying SEO principles to support content discovery and digital growth.
+
+### Software Requirements Engineer
+
+Applying software engineering principles to understand project requirements, identify functional and non-functional requirements, and plan software solutions.
+
+### Front-End Web Developer
+
+Developing responsive and user-friendly web interfaces using HTML, CSS, and JavaScript while exploring modern web engineering practices.
+
+### Mobile App Developer
+
+Exploring mobile application development using Android Studio and building practical application projects.
 
 ---
 
@@ -77,7 +92,7 @@ Researching content ideas, exploring trends, and applying SEO principles to supp
 
 Explore my portfolio and creative work:
 
-🔗 **[Visit My Portfolio](https://muhammadhamza560.github.io/)**
+🔗 [**Visit My Portfolio**](https://muhammadhamza560.github.io/)
 
 ---
 
