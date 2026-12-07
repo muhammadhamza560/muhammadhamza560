@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Hamza 👋
 
-### Professional Videographer & Editor | AI Video Creator & Graphic Designer | AI Prompt Engineer | Content Creator | Software Requirements Engineer | Front-End Web Developer | Mobile App Developer | Founder — MH Creative Studio
+### Professional Videographer & Editor | AI Video Creator & Graphic Designer | AI Prompt Engineer | Content Creator | Software Requirements Engineer | Front-End Web Developer | Mobile App Developer
 
 I'm Muhammad Hamza, a Software Engineering student and creative technology professional passionate about artificial intelligence, software development, digital media, and innovative digital solutions.
 
@@ -96,22 +96,9 @@ Explore my portfolio and creative work:
 
 ---
 
-## 🏢 MH Creative Studio
-
-### Founder — MH Creative Studio
-
-MH Creative Studio is my creative brand focused on AI-powered content creation, graphic design, video production, digital advertising, and creative technology.
-
-My goal is to combine creativity, technology, and innovation to deliver engaging digital content and creative solutions.
-
----
-
 ## 🤝 Connect With Me
 
 - 💼 **LinkedIn:** [Muhammad Hamza](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)
-- 📘 **Facebook:** [Muhammad Hamza](https://facebook.com/profile.php?id=61593624444556)
-- 📸 **Instagram:** [MH Creative Studio](https://www.instagram.com/mh_creative_studio/)
-- 🎵 **TikTok:** [@mh_creative_studio](https://www.tiktok.com/@mh_creative_studio)
 - 📧 **Email:** [xyz16804@gmail.com](mailto:xyz16804@gmail.com)
 
 ---
@@ -124,4 +111,4 @@ To combine software engineering, artificial intelligence, and creative technolog
 
 *Building with technology. Creating with AI. Growing through innovation.*
 
-**© Muhammad Hamza | MH Creative Studio**
+**© Muhammad Hamza**
