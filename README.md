@@ -1,197 +1,218 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=220&section=header&text=Muhammad%20Hamza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20Creative%20Technology&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:071A36,50:0756A5,100:168BCE\&height=220\&section=header\&text=Muhammad%20Hamza\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineering%20%7C%20AI%20Creative%20Technology\&descAlignY=58\&descSize=17)" width="100%" />
+<!-- PREMIUM HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=220&section=header&text=Muhammad%20Hamza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20Creative%20Technology&descAlignY=58&descSize=17" width="100%" />
 
 # Muhammad Hamza
 
 ### Software Engineer | AI Creative Technologist
 
-Building Digital Solutions • Exploring Artificial Intelligence • Creating with Technology
+Building Digital Solutions • Creating with AI • Innovating with Technology
 
-\<p>
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="mailto\:xyz16804\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-\</p>
+<p>
+<a href="https://muhammadhamza560.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muhammad-hamza-1a7740402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:xyz16804@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-\<img src="[https://komarev.com/ghpvc/?username=muhammadhamza560&label=PROFILE%20VIEWS&color=0756A5&style=flat-square](https://komarev.com/ghpvc/?username=muhammadhamza560\&label=PROFILE%20VIEWS\&color=0756A5\&style=flat-square)" />
+<img src="https://komarev.com/ghpvc/?username=muhammadhamza560&label=Profile%20Views&color=0756A5&style=flat" />
 
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Muhammad Hamza**, a Software Engineering student and technology enthusiast passionate about software development, artificial intelligence, and digital innovation.
+Hello! I'm **Muhammad Hamza**, a Software Engineering student, developer, and creative technology enthusiast.
 
-I enjoy combining technical knowledge with creative thinking to develop practical digital solutions and explore emerging technologies.
+I combine software engineering principles with AI-powered creativity to explore and build practical digital solutions.
+
+My interests span across software development, artificial intelligence, digital media production, and content automation.
 
 - 🎓 Software Engineering Student
-- 💻 Web & Mobile Application Development
+- 💻 Interested in Web & Mobile Application Development
 - 🤖 AI Prompt Engineering & Creative Technology
-- 🏗️ Software Design & Architecture
-- 🧠 Machine Learning Fundamentals
-- 🎬 AI Video Creation & Professional Video Editing
+- 🎬 Professional Videography & Video Editing
+- 📈 2+ Years of Experience in TikTok Automation
+- 🚀 Founder of **MH Creative Studio**
 - 🌍 Based in Pakistan
 
-**My Goal:** To build meaningful software solutions, continuously improve my technical expertise, and explore the possibilities of artificial intelligence.
-
----
+**My approach:** Combining technical knowledge, creative thinking, and continuous learning to turn ideas into meaningful digital experiences.
 
 ## 🛠️ Technical Skills
 
 ### Programming & Development
 
-\<div align="center">
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light" />
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github\&theme=light)" />
-
-\</div>
-
-| Category                | Technologies & Knowledge          |
-| ----------------------- | --------------------------------- |
-| Programming Languages   | C++                               |
-| Web Development         | HTML, CSS, JavaScript             |
-| Mobile Development      | Android Studio                    |
-| Programming Concepts    | Object-Oriented Programming       |
-| Computer Science        | Data Structures & Algorithms      |
-| Database Systems        | Database Fundamentals             |
-| Artificial Intelligence | Machine Learning Fundamentals     |
-| Software Engineering    | Software Requirements Engineering |
-| Software Architecture   | Software Design & Architecture    |
+| Category | Skills |
+|---|---|
+| Programming | C++ |
+| Web Development | HTML, CSS, JavaScript |
+| Mobile Development | Android Studio |
+| Programming Concepts | Object-Oriented Programming |
+| Computer Science | Data Structures & Algorithms |
+| Database | Database Systems |
+| Artificial Intelligence | Machine Learning Fundamentals |
+| Software Engineering | Requirements Engineering |
+| Software Architecture | Software Design & Architecture |
 
 ### 🤖 AI & Creative Technology
 
 - AI Prompt Engineering
 - AI Image Generation
-- AI Video Generation
+- AI Video Creation
 - AI-Powered Graphic Design
-- AI Creative Workflows
 - Image & Video Advertising
+- Creative Workflow Development
 
-### 🎬 Creative & Production Skills
+### 🎬 Digital Media & Production
 
 - Professional Videography
 - Video Editing
+- CapCut Editing
 - Graphic Design
 - Visual Storytelling
-- Creative Content Production
+- Social Media Content Creation
+
+### 📈 Digital Marketing & Automation
+
+- TikTok Automation — 2+ Years
+- SEO & Content Research
+- Social Media Management
+- Content Strategy
+- Trend Research & Analysis
+- Digital Content Optimization
 
 ---
 
 ## 🚀 Featured Projects
 
-\<div align="center">
+### 💻 Web & Software Development
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>🌐 Personal Portfolio\</h3>
+### 🌐 Personal Portfolio
 
-My professional portfolio showcasing my technical skills, projects, and creative work.
+**My Professional Portfolio**
 
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">View Portfolio →\</a>
+A personal website showcasing my technical skills, creative work, professional identity, and projects.
 
-\</td> \<td width="50%" valign="top">
+[View Portfolio](https://muhammadhamza560.github.io/)
 
-\<h3>🎓 Student Grade Calculator\</h3>
+</td>
+<td width="50%" valign="top">
 
-A web-based application developed using HTML, CSS, and JavaScript.
+### 🎓 Student Grade Calculator
+
+**Web-Based Grade Calculator**
+
+A responsive application built using HTML, CSS, and JavaScript.
 
 - Dynamic subject inputs
 - Automatic percentage calculation
 - Grade assignment
 - Input validation
 
-\<a href="[https://github.com/muhammadhamza560/student-grade-calculator](https://github.com/muhammadhamza560/student-grade-calculator)">View Repository →\</a>
+[View Repository](https://github.com/muhammadhamza560/student-grade-calculator)
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>📝 To-Do List App\</h3>
+### 📝 To-Do List App
 
-A task management application built using HTML, CSS, and JavaScript.
+**Task Management Application**
 
-\<a href="[https://github.com/muhammadhamza560/To-Do-List-App](https://github.com/muhammadhamza560/To-Do-List-App)">View Repository →\</a>
+A simple web application developed with HTML, CSS, and JavaScript.
 
-\</td>
-\<td width="50%" valign="top">
+[View Repository](https://github.com/muhammadhamza560/To-Do-List-App)
 
-\<h3>🎨 Creative CV\</h3>
+</td>
+<td width="50%" valign="top">
 
-A web-based personal CV project built with CSS.
+### 🎨 Creative CV
 
-\<a href="[https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)">View Repository →\</a>
+**Personal Creative CV Project**
 
-\</td>
-\</tr>
-\</table>
+A web-based CV project built with CSS.
 
-\</div>
+[View Repository](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)
+
+</td>
+</tr>
+</table>
+
+### 🔭 Current & Future Development
+
+**UniSphere — University Management System**
+
+An academic software engineering project focused on university administration and role-based experiences for Admin, Faculty, and Students.
+
+> Project development and implementation in progress.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&theme=transparent&hide_border=true&title_color=0756A5&icon_color=168BCE&text_color=64748b&rank_icon=github](https://github-readme-stats.vercel.app/api?username=muhammadhamza560\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=0756A5\&icon_color=168BCE\&text_color=64748b\&rank_icon=github)" /> \</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&theme=transparent&hide_border=true&title_color=0756A5&icon_color=168BCE&text_color=64748b&rank_icon=github" />
 
-\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&theme=transparent&hide_border=true&title_color=0756A5&text_color=64748b](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560\&layout=compact\&theme=transparent\&hide_border=true\&title_color=0756A5\&text_color=64748b)" /> \</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&theme=transparent&hide_border=true&title_color=0756A5&text_color=64748b" />
 
-\<br/>
+<img src="https://streak-stats.demolab.com?user=muhammadhamza560&theme=transparent&hide_border=true&ring=0756A5&fire=168BCE&currStreakLabel=0756A5" width="75%" />
 
-\<img src="[https://streak-stats.demolab.com?user=muhammadhamza560&theme=transparent&hide_border=true&ring=0756A5&fire=168BCE&currStreakLabel=0756A5](https://streak-stats.demolab.com?user=muhammadhamza560\&theme=transparent\&hide_border=true\&ring=0756A5\&fire=168BCE\&currStreakLabel=0756A5)" width="75%" />
-
-\</div>
+</div>
 
 ---
 
-## 🎯 Areas of Interest
+## 🎯 Professional Focus
 
-| Domain                  | Focus                                        |
-| ----------------------- | -------------------------------------------- |
-| Software Engineering    | Requirements, design and architecture        |
-| Web Development         | Responsive and user-friendly applications    |
-| Mobile Development      | Android application development              |
+| Area | Focus |
+|---|---|
+| Software Engineering | Requirements, design and architecture |
+| Web Development | Responsive and user-friendly interfaces |
+| Mobile Development | Android application development |
 | Artificial Intelligence | Prompt engineering and AI-powered creativity |
-| Machine Learning        | Fundamental concepts and exploration         |
-| Creative Technology     | Video production and digital design          |
+| Creative Production | Videography, editing and graphic design |
+| Digital Growth | SEO, content research and automation |
+
+## 🏢 MH Creative Studio
+
+**Founder — MH Creative Studio**
+
+A creative brand focused on AI-powered visual content, graphic design, video production, advertising, and digital creative solutions.
+
+Instagram: [@mh_creative_studio](https://www.instagram.com/mh_creative_studio/)
+
+TikTok: [@mh_creative_studio](https://www.tiktok.com/@mh_creative_studio)
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-\<div align="center">
+<p align="center">
+<a href="https://www.linkedin.com/in/muhammad-hamza-1a7740402/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://facebook.com/profile.php?id=61593624444556"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.instagram.com/mh_creative_studio/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@mh_creative_studio"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="mailto:xyz16804@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:xyz16804\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\</div>
-
----
-
-\<div align="center">
+<div align="center">
 
 ### 💡 My Mission
 
-To combine software engineering, artificial intelligence, and creative technology to build useful digital solutions and contribute to technological innovation.
+To combine software engineering, artificial intelligence, and creative technology to build useful digital solutions and create meaningful digital experiences.
 
-**Building with Technology. Innovating with Intelligence. Growing through Learning.**
+**Building with Technology. Creating with AI. Growing through Innovation.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071A36,50:0756A5,100:168BCE\&height=110\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=110&section=footer" width="100%" />
 
-\</div>
+</div>
