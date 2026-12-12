@@ -8,11 +8,7 @@
 
 Building Digital Solutions • Exploring Artificial Intelligence • Creating with Technology
 
-\<p>
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a>
-\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-\<a href="mailto\:xyz16804\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
-\</p>
+\<p> \<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a> \<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="mailto\:xyz16804\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
 
 \<img src="[https://komarev.com/ghpvc/?username=muhammadhamza560&label=Profile%20Views&color=0756A5&style=flat](https://komarev.com/ghpvc/?username=muhammadhamza560\&label=Profile%20Views\&color=0756A5\&style=flat)" />
 
@@ -42,9 +38,7 @@ I enjoy combining technical knowledge with creative thinking to develop practica
 
 ### Programming & Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github\&theme=light)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github\&theme=light)" /> \</p>
 
 | Category                | Technologies & Knowledge          |
 | ----------------------- | --------------------------------- |
@@ -123,15 +117,9 @@ A web-based personal CV project built with CSS.
 
 [View Repository →](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)
 
-\</td> \</tr> \</table>
-
-### 🔭 Current Project
-
-**UniSphere — University Management System**
-
-An academic software engineering project focused on university administration and role-based functionality for Admin, Faculty, and Students.
-
-**Status:** Development in progress.
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -166,13 +154,13 @@ An academic software engineering project focused on university administration an
 
 \<div align="center">
 
-\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)"> \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)">\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
 
-\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
 
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
+\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">\<img src="[https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a>
 
-\<a href="mailto\:xyz16804\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="mailto\:xyz16804\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
 
 \</div>
 
