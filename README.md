@@ -1,22 +1,19 @@
- <div align="center">
+<!-- PROFESSIONAL BLUE HEADER -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0756A5,100:168BCE&height=220&section=header&text=Muhammad%20Hamza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20Creative%20Technology&descAlignY=58&descSize=17)
 
-<!-- PREMIUM HEADER -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=220&section=header&text=Muhammad%20Hamza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20Creative%20Technology&descAlignY=58&descSize=17" width="100%" />
+<div align="center">
 
 # Muhammad Hamza
 
-### Software Engineer | AI Creative Technologist
+### Software Engineering Student | AI Creative Technology
 
-Building Digital Solutions • Creating with AI • Innovating with Technology
+Building digital solutions through software engineering, artificial intelligence, and creative technology.
 
-<p>
-  <a href="https://muhammadhamza560.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/muhammad-hamza-1a7740402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:xyz16804@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammadhamza560.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-168BCE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)
+[![Email](https://img.shields.io/badge/Email-0756A5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xyz16804@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=muhammadhamza560&label=Profile%20Views&color=0756A5&style=flat" />
+![Profile Views](https://komarev.com/ghpvc/?username=muhammadhamza560&label=PROFILE%20VIEWS&color=168BCE&style=flat)
 
 </div>
 
@@ -24,19 +21,16 @@ Building Digital Solutions • Creating with AI • Innovating with Technology
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Muhammad Hamza**, a Software Engineering student, developer, and creative technology enthusiast.
+I am a **Software Engineering student** interested in developing practical software solutions and exploring the possibilities of Artificial Intelligence in modern digital experiences.
 
-I combine software engineering principles with AI-powered creativity to explore and build practical digital solutions. My interests span software development, artificial intelligence, digital media production, and creative technology.
+My interests combine technical development with creative technology, allowing me to work across software development, AI-powered content creation, and digital design.
 
-- 🎓 Software Engineering Student
-- 💻 Interested in Web & Mobile Application Development
-- 🤖 AI Prompt Engineering & Creative Technology
-- 🏗️ Software Design & Architecture
-- 🧠 Machine Learning Fundamentals
-- 🎬 Videography, Video Editing & Graphic Design
-- 🌍 Based in Pakistan
-
-**My approach:** Combining technical knowledge, creative thinking, and continuous learning to turn ideas into meaningful digital experiences.
+- 🎓 Software Engineering student
+- 💻 Interested in software and web development
+- 🤖 Exploring AI tools, prompt engineering, and creative AI workflows
+- 🎨 Interested in AI-generated visuals and digital design
+- 🎬 Experienced in videography and video editing
+- 🚀 Focused on continuous learning and practical project development
 
 ---
 
@@ -44,40 +38,45 @@ I combine software engineering principles with AI-powered creativity to explore 
 
 ### Programming & Development
 
-<div align="center">
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light" />
+### Core Computer Science & Software Engineering
 
-</div>
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Database Fundamentals
+- Machine Learning Fundamentals
+- Software Requirements Engineering
+- Software Design & Architecture
 
-| Category | Skills |
-|---|---|
-| Programming | C++ |
-| Web Development | HTML, CSS, JavaScript |
-| Mobile Development | Android Studio |
-| Programming Concepts | Object-Oriented Programming |
-| Computer Science | Data Structures & Algorithms |
-| Database | Database Fundamentals |
-| Artificial Intelligence | Machine Learning Fundamentals |
-| Software Engineering | Software Requirements Engineering |
-| Software Architecture | Software Design & Architecture |
-
-### 🤖 AI & Creative Technology
+### AI & Creative Technology
 
 - AI Prompt Engineering
 - AI Image Generation
-- AI Video Creation
+- AI Video Generation
 - AI-Powered Graphic Design
-- Creative Workflow Development
-- Image & Video Advertising
+- Creative AI Workflows
 
-### 🎬 Digital Media & Production
+### Creative Skills
 
 - Professional Videography
 - Video Editing
-- Graphic Design
-- Visual Storytelling
-- Creative Content Production
+- Graphic Designing
+- Digital Content Creation
+
+---
+
+## 💻 Tools & Technologies
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github,vscode&theme=light)](https://skillicons.dev)
+
+</div>
 
 ---
 
@@ -87,7 +86,7 @@ I combine software engineering principles with AI-powered creativity to explore 
 
 My professional portfolio showcasing my technical skills, creative work, professional identity, and projects.
 
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">   \<img src="[https://img.shields.io/badge/VIEW%20PORTFOLIO-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/VIEW%20PORTFOLIO-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
+[![VIEW PORTFOLIO](https://img.shields.io/badge/VIEW%20PORTFOLIO-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammadhamza560.github.io/)
 
 ---
 
@@ -100,7 +99,7 @@ A web-based application built using HTML, CSS, and JavaScript.
 - Grade assignment
 - Input validation
 
-\<a href="[https://github.com/muhammadhamza560/student-grade-calculator](https://github.com/muhammadhamza560/student-grade-calculator)">   \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammadhamza560/student-grade-calculator)
 
 ---
 
@@ -108,7 +107,7 @@ A web-based application built using HTML, CSS, and JavaScript.
 
 A task-management web application developed using HTML, CSS, and JavaScript.
 
-\<a href="[https://github.com/muhammadhamza560/To-Do-List-App](https://github.com/muhammadhamza560/To-Do-List-App)">   \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammadhamza560/To-Do-List-App)
 
 ---
 
@@ -116,13 +115,7 @@ A task-management web application developed using HTML, CSS, and JavaScript.
 
 A web-based personal CV project built with CSS.
 
-\<a href="[https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-    </td>
-  </tr>
-</table>
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)
 
 ---
 
@@ -130,13 +123,11 @@ A web-based personal CV project built with CSS.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&theme=transparent&hide_border=true&title_color=0756A5&icon_color=168BCE&text_color=64748b&rank_icon=github" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0756A5&icon_color=168BCE&text_color=333333)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&theme=transparent&hide_border=true&title_color=0756A5&text_color=64748b" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&hide_border=true&bg_color=ffffff&title_color=0756A5&text_color=333333)
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=muhammadhamza560&theme=transparent&hide_border=true&ring=0756A5&fire=168BCE&currStreakLabel=0756A5" width="75%" />
+![GitHub Streak](https://streak-stats.demolab.com?user=muhammadhamza560&hide_border=true&background=FFFFFF&ring=0756A5&fire=168BCE&currStreakLabel=0756A5)
 
 </div>
 
@@ -144,14 +135,12 @@ A web-based personal CV project built with CSS.
 
 ## 🎯 Professional Focus
 
-| Area | Focus |
-|---|---|
-| Software Engineering | Requirements, design and architecture |
-| Web Development | Responsive and user-friendly interfaces |
-| Mobile Development | Android application development |
-| Artificial Intelligence | Prompt engineering and AI-powered creativity |
-| Machine Learning | Fundamental concepts and exploration |
-| Creative Production | Videography, editing and graphic design |
+My professional interests are centered around these areas:
+
+- **Software Engineering:** Understanding software development principles and building practical applications.
+- **Web Development:** Creating responsive and user-friendly web experiences.
+- **Artificial Intelligence:** Exploring AI tools, prompt engineering, and AI-powered creative workflows.
+- **Creative Technology:** Combining design, video, and emerging technologies to create digital content.
 
 ---
 
@@ -159,10 +148,9 @@ A web-based personal CV project built with CSS.
 
 <div align="center">
 
-<a href="https://github.com/muhammadhamza560"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muhammad-hamza-1a7740402/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://muhammadhamza560.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:xyz16804@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammadhamza560.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-168BCE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)
+[![Email](https://img.shields.io/badge/Email-0756A5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xyz16804@gmail.com)
 
 </div>
 
@@ -170,12 +158,10 @@ A web-based personal CV project built with CSS.
 
 <div align="center">
 
-### 💡 My Mission
+### 💡 Learn. Build. Create. Innovate.
 
-To combine software engineering, artificial intelligence, and creative technology to build useful digital solutions and create meaningful digital experiences.
-
-**Building with Technology. Creating with AI. Growing through Innovation.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,50:0756A5,100:168BCE&height=110&section=footer" width="100%" />
+*Combining engineering knowledge with creative thinking to build meaningful digital experiences.*
 
 </div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0756A5,100:168BCE&height=110&section=footer)
