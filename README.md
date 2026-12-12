@@ -83,59 +83,42 @@ I combine software engineering principles with AI-powered creativity to explore 
 
 ## 🚀 Featured Projects
 
-### 💻 Web & Software Development
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🌐 Personal Portfolio
 
-**My Professional Portfolio**
+My professional portfolio showcasing my technical skills, creative work, professional identity, and projects.
 
-A personal website showcasing my technical skills, creative work, professional identity, and projects.
+\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">   \<img src="[https://img.shields.io/badge/VIEW%20PORTFOLIO-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/VIEW%20PORTFOLIO-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
 
-<a href="https://muhammadhamza560.github.io/">View Portfolio ↗</a>
-
-    </td>
-    <td width="50%" valign="top">
+---
 
 ### 🎓 Student Grade Calculator
 
-**Web-Based Grade Calculator**
-
-A web application built using HTML, CSS, and JavaScript.
+A web-based application built using HTML, CSS, and JavaScript.
 
 - Dynamic subject inputs
 - Automatic percentage calculation
 - Grade assignment
 - Input validation
 
-<a href="https://github.com/muhammadhamza560/student-grade-calculator">View Repository ↗</a>
+\<a href="[https://github.com/muhammadhamza560/student-grade-calculator](https://github.com/muhammadhamza560/student-grade-calculator)">   \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+---
 
 ### 📝 To-Do List App
 
-**Task Management Application**
+A task-management web application developed using HTML, CSS, and JavaScript.
 
-A simple task-management web application developed with HTML, CSS, and JavaScript.
+\<a href="[https://github.com/muhammadhamza560/To-Do-List-App](https://github.com/muhammadhamza560/To-Do-List-App)">   \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-<a href="https://github.com/muhammadhamza560/To-Do-List-App">View Repository ↗</a>
-
-    </td>
-    <td width="50%" valign="top">
+---
 
 ### 🎨 Creative CV
 
-**Personal Creative CV Project**
+A web-based personal CV project built with CSS.
 
-A web-based CV project built with CSS.
-
-<a href="https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-">View Repository ↗</a>
+\<a href="[https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20REPOSITORY-168BCE?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
     </td>
   </tr>
