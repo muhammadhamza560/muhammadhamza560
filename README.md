@@ -8,9 +8,19 @@
 
 Building Digital Solutions • Exploring Artificial Intelligence • Creating with Technology
 
-\<p> \<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a> \<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="mailto\:xyz16804\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
+\<p>
+\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:xyz16804\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\</p>
 
-\<img src="[https://komarev.com/ghpvc/?username=muhammadhamza560&label=Profile%20Views&color=0756A5&style=flat](https://komarev.com/ghpvc/?username=muhammadhamza560\&label=Profile%20Views\&color=0756A5\&style=flat)" />
+\<img src="[https://komarev.com/ghpvc/?username=muhammadhamza560&label=PROFILE%20VIEWS&color=0756A5&style=flat-square](https://komarev.com/ghpvc/?username=muhammadhamza560\&label=PROFILE%20VIEWS\&color=0756A5\&style=flat-square)" />
 
 \</div>
 
@@ -30,7 +40,7 @@ I enjoy combining technical knowledge with creative thinking to develop practica
 - 🎬 AI Video Creation & Professional Video Editing
 - 🌍 Based in Pakistan
 
-**My goal:** To build meaningful software solutions, continuously improve my technical expertise, and explore the possibilities of artificial intelligence.
+**My Goal:** To build meaningful software solutions, continuously improve my technical expertise, and explore the possibilities of artificial intelligence.
 
 ---
 
@@ -38,7 +48,11 @@ I enjoy combining technical knowledge with creative thinking to develop practica
 
 ### Programming & Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github\&theme=light)" /> \</p>
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github&theme=light](https://skillicons.dev/icons?i=cpp,html,css,js,androidstudio,git,github\&theme=light)" />
+
+\</div>
 
 | Category                | Technologies & Knowledge          |
 | ----------------------- | --------------------------------- |
@@ -73,20 +87,19 @@ I enjoy combining technical knowledge with creative thinking to develop practica
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<div align="center">
 
-### 🌐 Personal Portfolio
+\<table> \<tr> \<td width="50%" valign="top">
+
+\<h3>🌐 Personal Portfolio\</h3>
 
 My professional portfolio showcasing my technical skills, projects, and creative work.
 
-[View Portfolio →](https://muhammadhamza560.github.io/)
+\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">View Portfolio →\</a>
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-### 🎓 Student Grade Calculator
+\<h3>🎓 Student Grade Calculator\</h3>
 
 A web-based application developed using HTML, CSS, and JavaScript.
 
@@ -95,31 +108,30 @@ A web-based application developed using HTML, CSS, and JavaScript.
 - Grade assignment
 - Input validation
 
-[View Repository →](https://github.com/muhammadhamza560/student-grade-calculator)
+\<a href="[https://github.com/muhammadhamza560/student-grade-calculator](https://github.com/muhammadhamza560/student-grade-calculator)">View Repository →\</a>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-### 📝 To-Do List App
+\<h3>📝 To-Do List App\</h3>
 
 A task management application built using HTML, CSS, and JavaScript.
 
-[View Repository →](https://github.com/muhammadhamza560/To-Do-List-App)
+\<a href="[https://github.com/muhammadhamza560/To-Do-List-App](https://github.com/muhammadhamza560/To-Do-List-App)">View Repository →\</a>
 
 \</td>
 \<td width="50%" valign="top">
 
-### 🎨 Creative CV
+\<h3>🎨 Creative CV\</h3>
 
 A web-based personal CV project built with CSS.
 
-[View Repository →](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)
+\<a href="[https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-](https://github.com/muhammadhamza560/muhammad-hamza-creative-cv-)">View Repository →\</a>
 
 \</td>
 \</tr>
 \</table>
+
+\</div>
 
 ---
 
@@ -127,9 +139,11 @@ A web-based personal CV project built with CSS.
 
 \<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&theme=transparent&hide_border=true&title_color=0756A5&icon_color=168BCE&text_color=64748b&rank_icon=github](https://github-readme-stats.vercel.app/api?username=muhammadhamza560\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=0756A5\&icon_color=168BCE\&text_color=64748b\&rank_icon=github)" />
+\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=muhammadhamza560&show_icons=true&theme=transparent&hide_border=true&title_color=0756A5&icon_color=168BCE&text_color=64748b&rank_icon=github](https://github-readme-stats.vercel.app/api?username=muhammadhamza560\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=0756A5\&icon_color=168BCE\&text_color=64748b\&rank_icon=github)" /> \</a>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&theme=transparent&hide_border=true&title_color=0756A5&text_color=64748b](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560\&layout=compact\&theme=transparent\&hide_border=true\&title_color=0756A5\&text_color=64748b)" />
+\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560&layout=compact&theme=transparent&hide_border=true&title_color=0756A5&text_color=64748b](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhamza560\&layout=compact\&theme=transparent\&hide_border=true\&title_color=0756A5\&text_color=64748b)" /> \</a>
+
+\<br/>
 
 \<img src="[https://streak-stats.demolab.com?user=muhammadhamza560&theme=transparent&hide_border=true&ring=0756A5&fire=168BCE&currStreakLabel=0756A5](https://streak-stats.demolab.com?user=muhammadhamza560\&theme=transparent\&hide_border=true\&ring=0756A5\&fire=168BCE\&currStreakLabel=0756A5)" width="75%" />
 
@@ -154,13 +168,17 @@ A web-based personal CV project built with CSS.
 
 \<div align="center">
 
-\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)">\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://github.com/muhammadhamza560](https://github.com/muhammadhamza560)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="[https://www.linkedin.com/in/muhammad-hamza-1a7740402/](https://www.linkedin.com/in/muhammad-hamza-1a7740402/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
-\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)">\<img src="[https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a>
+\<a href="[https://muhammadhamza560.github.io/](https://muhammadhamza560.github.io/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0756A5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
 
-\<a href="mailto\:xyz16804\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
+\<a href="mailto\:xyz16804\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
 \</div>
 
